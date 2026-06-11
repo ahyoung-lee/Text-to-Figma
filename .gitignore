@@ -1,0 +1,5 @@
+# .gitignore 구성
+.env
+referzip/
+__pycache__/
+*.pyc
